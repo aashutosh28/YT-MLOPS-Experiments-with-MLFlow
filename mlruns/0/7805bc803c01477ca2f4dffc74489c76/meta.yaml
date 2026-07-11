@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/MLops/YT-MLOPS-Experiments-with-MLFlow/mlruns/0/7805bc803c01477ca2f4dffc74489c76/artifacts
+end_time: 1783779953684
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 7805bc803c01477ca2f4dffc74489c76
+run_name: youthful-crow-86
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1783779952930
+status: 3
+tags: []
+user_id: vyomk
